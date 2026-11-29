@@ -401,6 +401,7 @@ Practicing dsa from leetcode
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3898-find-the-degree-of-each-vertex](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -521,4 +522,5 @@ Practicing dsa from leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->

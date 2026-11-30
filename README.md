@@ -50,6 +50,7 @@ Practicing dsa from leetcode
 | [0496-next-greater-element-i](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -92,6 +93,7 @@ Practicing dsa from leetcode
 | [0268-missing-number](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0496-next-greater-element-i](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1995-count-special-quadruplets](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1995-count-special-quadruplets/) | Easy |
@@ -471,6 +473,7 @@ Practicing dsa from leetcode
 | [0232-implement-queue-using-stacks](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |

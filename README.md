@@ -172,6 +172,7 @@ Practicing dsa from leetcode
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -207,6 +208,7 @@ Practicing dsa from leetcode
 | [1096-brace-expansion-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -291,6 +293,7 @@ Practicing dsa from leetcode
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |

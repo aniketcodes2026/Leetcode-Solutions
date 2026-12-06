@@ -1,19 +1,16 @@
-
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
+        for (int i = 0; i + 1 < s.size(); ++i) {
+            if (abs(s[i+1] - s[i]) == 1 ||
+                (s[i] == 'a' && s[i+1] == 'z') ||
+                (s[i] == 'z' && s[i+1] == 'a')) {
 
-        for (char c : s) {
-            if (!st.empty() && 
-                (abs(st.back() - c) == 1 || abs(st.back() - c) == 25)) {
-                st.pop_back();
-            }
-            else {
-                st.push_back(c);
+                s.erase(i, 2);
+                if (i > 0) i -= 2;
+                else i = -1;
             }
         }
-
-        return st;
+        return s;
     }
 };

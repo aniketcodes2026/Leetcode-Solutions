@@ -479,6 +479,7 @@ Practicing dsa from leetcode
 | [0040-combination-sum-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0052-n-queens-ii/) | Hard |
 | [0077-combinations](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0077-combinations/) | Medium |
 | [0089-gray-code](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0089-gray-code/) | Medium |
 | [0090-subsets-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0090-subsets-ii/) | Medium |
@@ -493,6 +494,7 @@ Practicing dsa from leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0052-n-queens-ii/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |

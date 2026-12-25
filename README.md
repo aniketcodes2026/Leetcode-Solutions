@@ -131,6 +131,7 @@ Practicing dsa from leetcode
 | [0357-count-numbers-with-unique-digits](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0412-fizz-buzz](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -296,6 +297,7 @@ Practicing dsa from leetcode
 | [0260-single-number-iii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0338-counting-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -385,6 +387,7 @@ Practicing dsa from leetcode
 | ------- | ------- |
 | [0112-path-sum](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0112-path-sum/) | Easy |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Breadth-First Search
@@ -392,6 +395,7 @@ Practicing dsa from leetcode
 | ------- | ------- |
 | [0112-path-sum](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0112-path-sum/) | Easy |
 | [0279-perfect-squares](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |

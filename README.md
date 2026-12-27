@@ -148,6 +148,7 @@ Practicing dsa from leetcode
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3894-traffic-signal-color](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +189,7 @@ Practicing dsa from leetcode
 | [3498-reverse-degree-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -314,6 +316,7 @@ Practicing dsa from leetcode
 | [3498-reverse-degree-of-a-string](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |

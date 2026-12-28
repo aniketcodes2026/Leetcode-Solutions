@@ -78,6 +78,7 @@ Practicing dsa from leetcode
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -486,6 +487,7 @@ Practicing dsa from leetcode
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2256-minimum-average-difference](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aniketcodes2026/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
